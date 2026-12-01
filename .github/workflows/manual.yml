@@ -8,5 +8,4 @@ jobs:
      runs-on: ubuntu-latest
      steps:
        - name: gitcheckout
-         run: echo "git-chechout-completed"
-  
+         uses: actions/checkout@v4 
