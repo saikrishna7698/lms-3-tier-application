@@ -8,4 +8,6 @@ jobs:
      runs-on: ubuntu-latest
      steps:
        - name: gitcheckout
-         uses: actions/checkout@v4 
+         uses: actions/checkout@v4
+         with:
+           fetch-depth: 0
