@@ -1,0 +1,10 @@
+name: test
+on: workflow_dispatch
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - name: this is app
+        run: echo "app-sucess"
+  
+  
