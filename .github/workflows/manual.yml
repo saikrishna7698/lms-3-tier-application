@@ -18,8 +18,10 @@ jobs:
            java-version: '17'
            distribution: 'temurin' 
            cache: maven
+           
        - name: maven version
          run: mvn -version
+         
        - name: clean package
          run: mvn clean 
            
