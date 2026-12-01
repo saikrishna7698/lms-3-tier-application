@@ -20,6 +20,6 @@ jobs:
            cache: maven
        - name: maven version
          run: mvn -version
-      
-               
+       - name: clean package
+         run: mvn clean 
            
