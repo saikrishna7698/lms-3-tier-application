@@ -13,9 +13,9 @@ jobs:
            fetch-depth: 0
 
        - name: setup-jdk-17
-         uses: actions/checkout@v5
+         uses: actions/checkout@v4
          with:
-           java-version: '21'
+           java-version: '17'
            distribution: 'temurin' 
            cache: maven
            
