@@ -1,10 +1,12 @@
-name: test
-on: workflow_dispatch
+name: gitcheckout
+on:
+ push:
+   branches:
+     - main
 jobs:
-  app:
-    runs-on: ubuntu-latest
-    steps:
-      - name: this is app
-        run: echo "app-sucess"
-  
+    chechout:
+     runs-on: ubuntu-latest
+     steps:
+       - name: gitcheckout
+         run: echo "git-chechout-completed"
   
